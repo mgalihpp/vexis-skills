@@ -7,19 +7,19 @@ Agent skill pack for operating the Vexis Trading Agents CLI safely.
 Install all skills in this repo:
 
 ```bash
-npx skills add <github-owner>/vexis-skills --skill '*' --yes
+npx skills add mgalihpp/vexis-skills --skill '*' --yes
 ```
 
 Install only this skill:
 
 ```bash
-npx skills add <github-owner>/vexis-skills --skill vexis-cli --yes
+npx skills add mgalihpp/vexis-skills --skill vexis-cli --yes
 ```
 
 Global install:
 
 ```bash
-npx skills add <github-owner>/vexis-skills --skill vexis-cli --yes --global
+npx skills add mgalihpp/vexis-skills --skill vexis-cli --yes --global
 ```
 
 ## Included skill
